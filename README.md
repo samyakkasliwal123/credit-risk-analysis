@@ -96,7 +96,7 @@ credit-risk-analysis/
 ├── reports/                  # reports, figures/, screenshots/, metrics, applicant assessments
 ├── tests/                    # pytest suite (16 tests)
 ├── run_project.py            # one-command pipeline
-├── PROJECT_LOG.md · TODO.md · RESUME.md
+├── PROJECT_LOG.md · TODO.md · RESUME.md · INTERVIEW_PREP.md
 └── requirements.txt
 ```
 
