@@ -1,0 +1,33 @@
+,mean_abs_shap
+Interest rate,0.36439
+Credit inquiries (6 mths),0.17597
+Annual income,0.14816
+Loan term,0.13675
+Loan purpose,0.10838
+Revolving utilisation,0.10831
+LendingClub grade,0.10388
+Loan-to-income ratio,0.09887
+Revolving balance-to-income,0.0672
+Length of credit history,0.0621
+Share of credit lines open,0.04801
+Loan amount,0.04797
+Monthly installment,0.0468
+Employment length,0.04639
+Revolving balance,0.04234
+Debt burden incl. new loan,0.03928
+Total credit lines,0.03786
+Public derogatory records,0.02863
+Installment-to-income ratio,0.02334
+Employment length not stated,0.02056
+Income verification,0.01992
+Debt-to-income ratio,0.01828
+Employment stability,0.01683
+Delinquency in last 24 mths,0.01555
+Past delinquency on file,0.01477
+Open credit lines,0.01413
+LendingClub sub-grade,0.01368
+Delinquencies (2 yrs),0.0113
+Public record / bankruptcy,0.00958
+Home ownership,0.00901
+Utilisation band,0.00481
+Bankruptcies,0.00258

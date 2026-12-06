@@ -1,0 +1,981 @@
+{
+  "n_loans": 42535,
+  "n_defaults": 6431,
+  "default_rate": 0.1512,
+  "total_loan_amount": 471701350.0,
+  "avg_loan_amount": 11089.72,
+  "avg_int_rate": 12.165,
+  "issue_date_min": "2007-06-01",
+  "issue_date_max": "2011-12-01",
+  "by_grade": [
+    {
+      "grade": "A",
+      "loans": 10183,
+      "defaults": 610,
+      "default_rate": 0.0599
+    },
+    {
+      "grade": "B",
+      "loans": 12389,
+      "defaults": 1518,
+      "default_rate": 0.1225
+    },
+    {
+      "grade": "C",
+      "loans": 8740,
+      "defaults": 1504,
+      "default_rate": 0.1721
+    },
+    {
+      "grade": "D",
+      "loans": 6016,
+      "defaults": 1327,
+      "default_rate": 0.2206
+    },
+    {
+      "grade": "E",
+      "loans": 3394,
+      "defaults": 883,
+      "default_rate": 0.2602
+    },
+    {
+      "grade": "F",
+      "loans": 1301,
+      "defaults": 416,
+      "default_rate": 0.3198
+    },
+    {
+      "grade": "G",
+      "loans": 512,
+      "defaults": 173,
+      "default_rate": 0.3379
+    }
+  ],
+  "by_income_group": [
+    {
+      "income_group": "<30k",
+      "loans": 5093,
+      "defaults": 979,
+      "default_rate": 0.1922
+    },
+    {
+      "income_group": "30-50k",
+      "loans": 11878,
+      "defaults": 2002,
+      "default_rate": 0.1685
+    },
+    {
+      "income_group": "50-75k",
+      "loans": 12748,
+      "defaults": 1892,
+      "default_rate": 0.1484
+    },
+    {
+      "income_group": "75-100k",
+      "loans": 6686,
+      "defaults": 844,
+      "default_rate": 0.1262
+    },
+    {
+      "income_group": "100-150k",
+      "loans": 4403,
+      "defaults": 498,
+      "default_rate": 0.1131
+    },
+    {
+      "income_group": "150k+",
+      "loans": 1723,
+      "defaults": 216,
+      "default_rate": 0.1254
+    }
+  ],
+  "by_purpose": [
+    {
+      "purpose": "small_business",
+      "loans": 1992,
+      "defaults": 551,
+      "default_rate": 0.2766
+    },
+    {
+      "purpose": "educational",
+      "loans": 422,
+      "defaults": 88,
+      "default_rate": 0.2085
+    },
+    {
+      "purpose": "renewable_energy",
+      "loans": 106,
+      "defaults": 20,
+      "default_rate": 0.1887
+    },
+    {
+      "purpose": "other",
+      "loans": 4425,
+      "defaults": 758,
+      "default_rate": 0.1713
+    },
+    {
+      "purpose": "moving",
+      "loans": 629,
+      "defaults": 107,
+      "default_rate": 0.1701
+    },
+    {
+      "purpose": "medical",
+      "loans": 753,
+      "defaults": 128,
+      "default_rate": 0.17
+    },
+    {
+      "purpose": "house",
+      "loans": 426,
+      "defaults": 70,
+      "default_rate": 0.1643
+    },
+    {
+      "purpose": "debt_consolidation",
+      "loans": 19776,
+      "defaults": 3084,
+      "default_rate": 0.1559
+    },
+    {
+      "purpose": "vacation",
+      "loans": 400,
+      "defaults": 59,
+      "default_rate": 0.1475
+    },
+    {
+      "purpose": "home_improvement",
+      "loans": 3199,
+      "defaults": 422,
+      "default_rate": 0.1319
+    },
+    {
+      "purpose": "credit_card",
+      "loans": 5477,
+      "defaults": 617,
+      "default_rate": 0.1127
+    },
+    {
+      "purpose": "wedding",
+      "loans": 1004,
+      "defaults": 109,
+      "default_rate": 0.1086
+    },
+    {
+      "purpose": "car",
+      "loans": 1615,
+      "defaults": 173,
+      "default_rate": 0.1071
+    },
+    {
+      "purpose": "major_purchase",
+      "loans": 2311,
+      "defaults": 245,
+      "default_rate": 0.106
+    }
+  ],
+  "by_int_rate_band": [
+    {
+      "int_rate_band": "<8%",
+      "loans": 8288,
+      "defaults": 444,
+      "default_rate": 0.0536
+    },
+    {
+      "int_rate_band": "8-10%",
+      "loans": 4305,
+      "defaults": 419,
+      "default_rate": 0.0973
+    },
+    {
+      "int_rate_band": "10-12%",
+      "loans": 8969,
+      "defaults": 1172,
+      "default_rate": 0.1307
+    },
+    {
+      "int_rate_band": "12-14%",
+      "loans": 8202,
+      "defaults": 1345,
+      "default_rate": 0.164
+    },
+    {
+      "int_rate_band": "14-16%",
+      "loans": 6245,
+      "defaults": 1251,
+      "default_rate": 0.2003
+    },
+    {
+      "int_rate_band": "16-18%",
+      "loans": 3782,
+      "defaults": 974,
+      "default_rate": 0.2575
+    },
+    {
+      "int_rate_band": "18-20%",
+      "loans": 1805,
+      "defaults": 505,
+      "default_rate": 0.2798
+    },
+    {
+      "int_rate_band": "20%+",
+      "loans": 939,
+      "defaults": 321,
+      "default_rate": 0.3419
+    }
+  ],
+  "by_loan_amnt_decile": [
+    {
+      "median": 2400.0,
+      "default_rate": 0.1517,
+      "loans": 4310
+    },
+    {
+      "median": 4500.0,
+      "default_rate": 0.1447,
+      "loans": 6232
+    },
+    {
+      "median": 6000.0,
+      "default_rate": 0.1253,
+      "loans": 3081
+    },
+    {
+      "median": 7000.0,
+      "default_rate": 0.1377,
+      "loans": 3405
+    },
+    {
+      "median": 8400.0,
+      "default_rate": 0.1457,
+      "loans": 4249
+    },
+    {
+      "median": 10000.0,
+      "default_rate": 0.1401,
+      "loans": 4246
+    },
+    {
+      "median": 12000.0,
+      "default_rate": 0.138,
+      "loans": 4760
+    },
+    {
+      "median": 15000.0,
+      "default_rate": 0.1583,
+      "loans": 3759
+    },
+    {
+      "median": 20000.0,
+      "default_rate": 0.1712,
+      "loans": 4374
+    },
+    {
+      "median": 25000.0,
+      "default_rate": 0.1954,
+      "loans": 4119
+    }
+  ],
+  "by_dti_decile": [
+    {
+      "median": 2.1,
+      "default_rate": 0.1346,
+      "loans": 4264
+    },
+    {
+      "median": 5.58,
+      "default_rate": 0.1224,
+      "loans": 4255
+    },
+    {
+      "median": 8.2,
+      "default_rate": 0.1376,
+      "loans": 4245
+    },
+    {
+      "median": 10.4,
+      "default_rate": 0.1373,
+      "loans": 4253
+    },
+    {
+      "median": 12.5,
+      "default_rate": 0.1541,
+      "loans": 4257
+    },
+    {
+      "median": 14.45,
+      "default_rate": 0.1531,
+      "loans": 4259
+    },
+    {
+      "median": 16.5,
+      "default_rate": 0.1621,
+      "loans": 4257
+    },
+    {
+      "median": 18.69,
+      "default_rate": 0.1682,
+      "loans": 4244
+    },
+    {
+      "median": 21.06,
+      "default_rate": 0.1722,
+      "loans": 4274
+    },
+    {
+      "median": 23.93,
+      "default_rate": 0.1703,
+      "loans": 4227
+    }
+  ],
+  "spearman_with_default": {
+    "int_rate": 0.1964,
+    "term": 0.1336,
+    "inq_last_6mths": 0.0981,
+    "revol_util": 0.0956,
+    "loan_to_income": 0.0875,
+    "installment_to_income": 0.0712,
+    "annual_inc": -0.0685,
+    "pub_rec": 0.0581,
+    "dti": 0.0436,
+    "loan_amnt": 0.0332,
+    "total_acc": -0.0254,
+    "credit_history_years": -0.0215,
+    "delinq_2yrs": 0.0207,
+    "installment": 0.0173,
+    "emp_length": 0.012,
+    "revol_bal": 0.012,
+    "open_acc": -0.0114
+  },
+  "missing_pct": {
+    "loan_amnt": 0.0,
+    "dti": 0.0,
+    "annual_inc": 0.01,
+    "earliest_cr_line": 0.07,
+    "inq_last_6mths": 0.07,
+    "pub_rec": 0.07,
+    "revol_util": 0.21,
+    "emp_length": 2.61,
+    "pub_rec_bankruptcies": 3.21,
+    "mths_since_last_delinq": 63.3,
+    "mths_since_last_record": 91.42
+  },
+  "by_emp_length": [
+    {
+      "emp_length": "0.0",
+      "loans": 5062,
+      "defaults": 751,
+      "default_rate": 0.1484
+    },
+    {
+      "emp_length": "1.0",
+      "loans": 3595,
+      "defaults": 551,
+      "default_rate": 0.1533
+    },
+    {
+      "emp_length": "2.0",
+      "loans": 4743,
+      "defaults": 654,
+      "default_rate": 0.1379
+    },
+    {
+      "emp_length": "3.0",
+      "loans": 4364,
+      "defaults": 630,
+      "default_rate": 0.1444
+    },
+    {
+      "emp_length": "4.0",
+      "loans": 3649,
+      "defaults": 522,
+      "default_rate": 0.1431
+    },
+    {
+      "emp_length": "5.0",
+      "loans": 3458,
+      "defaults": 509,
+      "default_rate": 0.1472
+    },
+    {
+      "emp_length": "6.0",
+      "loans": 2375,
+      "defaults": 352,
+      "default_rate": 0.1482
+    },
+    {
+      "emp_length": "7.0",
+      "loans": 1875,
+      "defaults": 295,
+      "default_rate": 0.1573
+    },
+    {
+      "emp_length": "8.0",
+      "loans": 1592,
+      "defaults": 238,
+      "default_rate": 0.1495
+    },
+    {
+      "emp_length": "9.0",
+      "loans": 1341,
+      "defaults": 180,
+      "default_rate": 0.1342
+    },
+    {
+      "emp_length": "10.0",
+      "loans": 9369,
+      "defaults": 1504,
+      "default_rate": 0.1605
+    }
+  ],
+  "by_home_ownership": [
+    {
+      "home_ownership": "MORTGAGE",
+      "loans": 18959,
+      "defaults": 2699,
+      "default_rate": 0.1424
+    },
+    {
+      "home_ownership": "OTHER",
+      "loans": 144,
+      "defaults": 30,
+      "default_rate": 0.2083
+    },
+    {
+      "home_ownership": "OWN",
+      "loans": 3251,
+      "defaults": 495,
+      "default_rate": 0.1523
+    },
+    {
+      "home_ownership": "RENT",
+      "loans": 20181,
+      "defaults": 3207,
+      "default_rate": 0.1589
+    }
+  ],
+  "by_term": [
+    {
+      "term": "36",
+      "loans": 31534,
+      "defaults": 3876,
+      "default_rate": 0.1229
+    },
+    {
+      "term": "60",
+      "loans": 11001,
+      "defaults": 2555,
+      "default_rate": 0.2323
+    }
+  ],
+  "by_verification_status": [
+    {
+      "verification_status": "Not Verified",
+      "loans": 18758,
+      "defaults": 2655,
+      "default_rate": 0.1415
+    },
+    {
+      "verification_status": "Source Verified",
+      "loans": 10306,
+      "defaults": 1534,
+      "default_rate": 0.1488
+    },
+    {
+      "verification_status": "Verified",
+      "loans": 13471,
+      "defaults": 2242,
+      "default_rate": 0.1664
+    }
+  ],
+  "by_emp_stability": [
+    {
+      "emp_stability": "established",
+      "loans": 16214,
+      "defaults": 2315,
+      "default_rate": 0.1428
+    },
+    {
+      "emp_stability": "long_tenure",
+      "loans": 9369,
+      "defaults": 1504,
+      "default_rate": 0.1605
+    },
+    {
+      "emp_stability": "new",
+      "loans": 8657,
+      "defaults": 1302,
+      "default_rate": 0.1504
+    },
+    {
+      "emp_stability": "stable",
+      "loans": 7183,
+      "defaults": 1065,
+      "default_rate": 0.1483
+    },
+    {
+      "emp_stability": "unknown",
+      "loans": 1112,
+      "defaults": 245,
+      "default_rate": 0.2203
+    }
+  ],
+  "by_utilization_band": [
+    {
+      "utilization_band": "high",
+      "loans": 8921,
+      "defaults": 1524,
+      "default_rate": 0.1708
+    },
+    {
+      "utilization_band": "low",
+      "loans": 12391,
+      "defaults": 1357,
+      "default_rate": 0.1095
+    },
+    {
+      "utilization_band": "moderate",
+      "loans": 13668,
+      "defaults": 1992,
+      "default_rate": 0.1457
+    },
+    {
+      "utilization_band": "unknown",
+      "loans": 90,
+      "defaults": 22,
+      "default_rate": 0.2444
+    },
+    {
+      "utilization_band": "very_high",
+      "loans": 7465,
+      "defaults": 1536,
+      "default_rate": 0.2058
+    }
+  ],
+  "by_ever_delinquent": [
+    {
+      "ever_delinquent": "0",
+      "loans": 26926,
+      "defaults": 3808,
+      "default_rate": 0.1414
+    },
+    {
+      "ever_delinquent": "1",
+      "loans": 15609,
+      "defaults": 2623,
+      "default_rate": 0.168
+    }
+  ],
+  "by_has_public_record": [
+    {
+      "has_public_record": "0",
+      "loans": 40159,
+      "defaults": 5868,
+      "default_rate": 0.1461
+    },
+    {
+      "has_public_record": "1",
+      "loans": 2376,
+      "defaults": 563,
+      "default_rate": 0.237
+    }
+  ],
+  "by_inq_last_6mths": [
+    {
+      "inq_last_6mths": "0.0",
+      "loans": 19657,
+      "defaults": 2364,
+      "default_rate": 0.1203
+    },
+    {
+      "inq_last_6mths": "1.0",
+      "loans": 11247,
+      "defaults": 1759,
+      "default_rate": 0.1564
+    },
+    {
+      "inq_last_6mths": "2.0",
+      "loans": 5987,
+      "defaults": 987,
+      "default_rate": 0.1649
+    },
+    {
+      "inq_last_6mths": "3.0",
+      "loans": 3182,
+      "defaults": 661,
+      "default_rate": 0.2077
+    },
+    {
+      "inq_last_6mths": "4.0",
+      "loans": 1056,
+      "defaults": 229,
+      "default_rate": 0.2169
+    },
+    {
+      "inq_last_6mths": "5.0",
+      "loans": 596,
+      "defaults": 162,
+      "default_rate": 0.2718
+    },
+    {
+      "inq_last_6mths": "6.0",
+      "loans": 339,
+      "defaults": 106,
+      "default_rate": 0.3127
+    },
+    {
+      "inq_last_6mths": "7.0",
+      "loans": 182,
+      "defaults": 66,
+      "default_rate": 0.3626
+    },
+    {
+      "inq_last_6mths": "8.0",
+      "loans": 115,
+      "defaults": 45,
+      "default_rate": 0.3913
+    },
+    {
+      "inq_last_6mths": "9.0",
+      "loans": 50,
+      "defaults": 18,
+      "default_rate": 0.36
+    },
+    {
+      "inq_last_6mths": "10.0",
+      "loans": 24,
+      "defaults": 3,
+      "default_rate": 0.125
+    },
+    {
+      "inq_last_6mths": "11.0",
+      "loans": 15,
+      "defaults": 3,
+      "default_rate": 0.2
+    },
+    {
+      "inq_last_6mths": "12.0",
+      "loans": 15,
+      "defaults": 6,
+      "default_rate": 0.4
+    },
+    {
+      "inq_last_6mths": "13.0",
+      "loans": 6,
+      "defaults": 2,
+      "default_rate": 0.3333
+    },
+    {
+      "inq_last_6mths": "14.0",
+      "loans": 6,
+      "defaults": 5,
+      "default_rate": 0.8333
+    },
+    {
+      "inq_last_6mths": "15.0",
+      "loans": 9,
+      "defaults": 5,
+      "default_rate": 0.5556
+    },
+    {
+      "inq_last_6mths": "16.0",
+      "loans": 3,
+      "defaults": 0,
+      "default_rate": 0.0
+    },
+    {
+      "inq_last_6mths": "17.0",
+      "loans": 2,
+      "defaults": 1,
+      "default_rate": 0.5
+    },
+    {
+      "inq_last_6mths": "18.0",
+      "loans": 4,
+      "defaults": 2,
+      "default_rate": 0.5
+    },
+    {
+      "inq_last_6mths": "19.0",
+      "loans": 2,
+      "defaults": 0,
+      "default_rate": 0.0
+    },
+    {
+      "inq_last_6mths": "20.0",
+      "loans": 1,
+      "defaults": 1,
+      "default_rate": 1.0
+    },
+    {
+      "inq_last_6mths": "24.0",
+      "loans": 2,
+      "defaults": 0,
+      "default_rate": 0.0
+    },
+    {
+      "inq_last_6mths": "25.0",
+      "loans": 1,
+      "defaults": 1,
+      "default_rate": 1.0
+    },
+    {
+      "inq_last_6mths": "27.0",
+      "loans": 1,
+      "defaults": 0,
+      "default_rate": 0.0
+    },
+    {
+      "inq_last_6mths": "28.0",
+      "loans": 1,
+      "defaults": 0,
+      "default_rate": 0.0
+    },
+    {
+      "inq_last_6mths": "31.0",
+      "loans": 1,
+      "defaults": 0,
+      "default_rate": 0.0
+    },
+    {
+      "inq_last_6mths": "32.0",
+      "loans": 1,
+      "defaults": 1,
+      "default_rate": 1.0
+    },
+    {
+      "inq_last_6mths": "33.0",
+      "loans": 1,
+      "defaults": 1,
+      "default_rate": 1.0
+    }
+  ],
+  "by_issue_quarter": {
+    "2007Q2": {
+      "loans": 24,
+      "default_rate": 0.125
+    },
+    "2007Q3": {
+      "loans": 190,
+      "default_rate": 0.2105
+    },
+    "2007Q4": {
+      "loans": 389,
+      "default_rate": 0.2956
+    },
+    "2008Q1": {
+      "loans": 1013,
+      "default_rate": 0.231
+    },
+    "2008Q2": {
+      "loans": 498,
+      "default_rate": 0.2209
+    },
+    "2008Q3": {
+      "loans": 298,
+      "default_rate": 0.1745
+    },
+    "2008Q4": {
+      "loans": 584,
+      "default_rate": 0.1712
+    },
+    "2009Q1": {
+      "loans": 895,
+      "default_rate": 0.1374
+    },
+    "2009Q2": {
+      "loans": 1098,
+      "default_rate": 0.1439
+    },
+    "2009Q3": {
+      "loans": 1364,
+      "default_rate": 0.1276
+    },
+    "2009Q4": {
+      "loans": 1924,
+      "default_rate": 0.1393
+    },
+    "2010Q1": {
+      "loans": 2172,
+      "default_rate": 0.1169
+    },
+    "2010Q2": {
+      "loans": 3006,
+      "default_rate": 0.1467
+    },
+    "2010Q3": {
+      "loans": 3568,
+      "default_rate": 0.1505
+    },
+    "2010Q4": {
+      "loans": 3791,
+      "default_rate": 0.1385
+    },
+    "2011Q1": {
+      "loans": 4126,
+      "default_rate": 0.1369
+    },
+    "2011Q2": {
+      "loans": 5102,
+      "default_rate": 0.1535
+    },
+    "2011Q3": {
+      "loans": 5876,
+      "default_rate": 0.1465
+    },
+    "2011Q4": {
+      "loans": 6617,
+      "default_rate": 0.1644
+    }
+  },
+  "median_by_outcome": {
+    "0": {
+      "annual_inc": 60000.0,
+      "loan_amnt": 9600.0,
+      "dti": 13.31,
+      "int_rate": 11.71,
+      "installment_to_income": 0.0564,
+      "loan_to_income": 0.1591,
+      "revol_util": 48.1,
+      "credit_history_years": 12.5038
+    },
+    "1": {
+      "annual_inc": 53000.0,
+      "loan_amnt": 10000.0,
+      "dti": 14.34,
+      "int_rate": 13.8,
+      "installment_to_income": 0.0651,
+      "loan_to_income": 0.1905,
+      "revol_util": 58.2,
+      "credit_history_years": 12.2464
+    }
+  },
+  "installment_to_income_quintiles": [
+    {
+      "iti_q": "(-0.000711, 0.0306]",
+      "loans": 8507,
+      "defaults": 1059,
+      "default_rate": 0.1245
+    },
+    {
+      "iti_q": "(0.0306, 0.0483]",
+      "loans": 8506,
+      "defaults": 1122,
+      "default_rate": 0.1319
+    },
+    {
+      "iti_q": "(0.0483, 0.068]",
+      "loans": 8506,
+      "defaults": 1212,
+      "default_rate": 0.1425
+    },
+    {
+      "iti_q": "(0.068, 0.0967]",
+      "loans": 8506,
+      "defaults": 1361,
+      "default_rate": 0.16
+    },
+    {
+      "iti_q": "(0.0967, 0.542]",
+      "loans": 8506,
+      "defaults": 1677,
+      "default_rate": 0.1972
+    }
+  ],
+  "loan_to_income_quintiles": [
+    {
+      "lti_q": "(-0.00021100000000000003, 0.0843]",
+      "loans": 8507,
+      "defaults": 1054,
+      "default_rate": 0.1239
+    },
+    {
+      "lti_q": "(0.0843, 0.135]",
+      "loans": 8512,
+      "defaults": 1052,
+      "default_rate": 0.1236
+    },
+    {
+      "lti_q": "(0.135, 0.194]",
+      "loans": 8523,
+      "defaults": 1164,
+      "default_rate": 0.1366
+    },
+    {
+      "lti_q": "(0.194, 0.278]",
+      "loans": 8622,
+      "defaults": 1382,
+      "default_rate": 0.1603
+    },
+    {
+      "lti_q": "(0.278, 1.338]",
+      "loans": 8367,
+      "defaults": 1779,
+      "default_rate": 0.2126
+    }
+  ],
+  "realised_return_by_grade": [
+    {
+      "grade": "A",
+      "loans": 10183,
+      "default_rate": 0.0599,
+      "avg_int_rate": 7.3427,
+      "avg_lifetime_return": 0.0685
+    },
+    {
+      "grade": "B",
+      "loans": 12389,
+      "default_rate": 0.1225,
+      "avg_int_rate": 11.0142,
+      "avg_lifetime_return": 0.0961
+    },
+    {
+      "grade": "C",
+      "loans": 8740,
+      "default_rate": 0.1721,
+      "avg_int_rate": 13.4999,
+      "avg_lifetime_return": 0.1042
+    },
+    {
+      "grade": "D",
+      "loans": 6016,
+      "default_rate": 0.2206,
+      "avg_int_rate": 15.5771,
+      "avg_lifetime_return": 0.1137
+    },
+    {
+      "grade": "E",
+      "loans": 3394,
+      "default_rate": 0.2602,
+      "avg_int_rate": 17.3768,
+      "avg_lifetime_return": 0.1389
+    },
+    {
+      "grade": "F",
+      "loans": 1301,
+      "default_rate": 0.3198,
+      "avg_int_rate": 19.2653,
+      "avg_lifetime_return": 0.1304
+    },
+    {
+      "grade": "G",
+      "loans": 512,
+      "default_rate": 0.3379,
+      "avg_int_rate": 20.4512,
+      "avg_lifetime_return": 0.1176
+    }
+  ],
+  "realised_return_by_term": [
+    {
+      "term": 36,
+      "default_rate": 0.1229,
+      "avg_lifetime_return": 0.0799
+    },
+    {
+      "term": 60,
+      "default_rate": 0.2323,
+      "avg_lifetime_return": 0.1515
+    }
+  ]
+}

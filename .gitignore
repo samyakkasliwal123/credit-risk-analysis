@@ -1,0 +1,18 @@
+# Raw data is downloaded by `python -m src.data_loader --download` (not redistributed)
+data/raw/*
+!data/raw/.gitkeep
+# Generated data (rebuild with `python run_project.py`)
+data/processed/*
+!data/processed/.gitkeep
+# Model binaries are rebuilt by the pipeline
+models/*.joblib
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store

@@ -1,0 +1,382 @@
+{
+  "split": {
+    "train": {
+      "loans": 20814,
+      "default_rate": 0.1506,
+      "from": "2007-06-01",
+      "to": "2010-12-01"
+    },
+    "validation": {
+      "loans": 9228,
+      "default_rate": 0.1461,
+      "from": "2011-01-01",
+      "to": "2011-06-01"
+    },
+    "test": {
+      "loans": 12493,
+      "default_rate": 0.156,
+      "from": "2011-07-01",
+      "to": "2011-12-01"
+    }
+  },
+  "champion": "XGBoost",
+  "selection_rule": "highest validation ROC-AUC; a simpler model is preferred if within 0.005",
+  "models": {
+    "Logistic Regression": {
+      "params": {
+        "C": 0.01,
+        "class_weight": "balanced"
+      },
+      "val_roc_auc_raw": 0.6988,
+      "validation": {
+        "threshold": 0.1694,
+        "accuracy": 0.6928,
+        "precision": 0.2561,
+        "recall": 0.5794,
+        "f1": 0.3552,
+        "roc_auc": 0.6988,
+        "pr_auc": 0.2647,
+        "ks": 0.298,
+        "gini": 0.3976,
+        "brier": 0.1173,
+        "ece": 0.0143,
+        "flagged_share": 0.3304,
+        "tn": 5612,
+        "fp": 2268,
+        "fn": 567,
+        "tp": 781
+      },
+      "test": {
+        "threshold": 0.1694,
+        "accuracy": 0.6864,
+        "precision": 0.2696,
+        "recall": 0.5911,
+        "f1": 0.3703,
+        "roc_auc": 0.7005,
+        "pr_auc": 0.2961,
+        "ks": 0.2969,
+        "gini": 0.401,
+        "brier": 0.1225,
+        "ece": 0.0113,
+        "flagged_share": 0.342,
+        "tn": 7423,
+        "fp": 3121,
+        "fn": 797,
+        "tp": 1152
+      }
+    },
+    "Decision Tree": {
+      "params": {
+        "max_depth": 6,
+        "min_samples_leaf": 200,
+        "class_weight": null
+      },
+      "val_roc_auc_raw": 0.6695,
+      "validation": {
+        "threshold": 0.1637,
+        "accuracy": 0.6722,
+        "precision": 0.2351,
+        "recall": 0.5519,
+        "f1": 0.3297,
+        "roc_auc": 0.6695,
+        "pr_auc": 0.2246,
+        "ks": 0.2615,
+        "gini": 0.3391,
+        "brier": 0.1195,
+        "ece": 0.012,
+        "flagged_share": 0.343,
+        "tn": 5459,
+        "fp": 2421,
+        "fn": 604,
+        "tp": 744
+      },
+      "test": {
+        "threshold": 0.1637,
+        "accuracy": 0.6671,
+        "precision": 0.2531,
+        "recall": 0.5813,
+        "f1": 0.3527,
+        "roc_auc": 0.6772,
+        "pr_auc": 0.2604,
+        "ks": 0.2681,
+        "gini": 0.3543,
+        "brier": 0.1248,
+        "ece": 0.0121,
+        "flagged_share": 0.3583,
+        "tn": 7201,
+        "fp": 3343,
+        "fn": 816,
+        "tp": 1133
+      }
+    },
+    "Random Forest": {
+      "params": {
+        "max_depth": 12,
+        "min_samples_leaf": 20,
+        "class_weight": null
+      },
+      "val_roc_auc_raw": 0.6981,
+      "validation": {
+        "threshold": 0.1595,
+        "accuracy": 0.6484,
+        "precision": 0.2386,
+        "recall": 0.6424,
+        "f1": 0.348,
+        "roc_auc": 0.6981,
+        "pr_auc": 0.2629,
+        "ks": 0.293,
+        "gini": 0.3962,
+        "brier": 0.1172,
+        "ece": 0.0064,
+        "flagged_share": 0.3933,
+        "tn": 5117,
+        "fp": 2763,
+        "fn": 482,
+        "tp": 866
+      },
+      "test": {
+        "threshold": 0.1595,
+        "accuracy": 0.654,
+        "precision": 0.2538,
+        "recall": 0.628,
+        "f1": 0.3615,
+        "roc_auc": 0.6999,
+        "pr_auc": 0.3001,
+        "ks": 0.295,
+        "gini": 0.3998,
+        "brier": 0.1226,
+        "ece": 0.014,
+        "flagged_share": 0.386,
+        "tn": 6946,
+        "fp": 3598,
+        "fn": 725,
+        "tp": 1224
+      }
+    },
+    "XGBoost": {
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 600,
+        "min_child_weight": 20,
+        "scale_pos_weight": 1.0
+      },
+      "val_roc_auc_raw": 0.7038,
+      "validation": {
+        "threshold": 0.1774,
+        "accuracy": 0.7056,
+        "precision": 0.2616,
+        "recall": 0.5571,
+        "f1": 0.356,
+        "roc_auc": 0.7038,
+        "pr_auc": 0.2642,
+        "ks": 0.3016,
+        "gini": 0.4077,
+        "brier": 0.1171,
+        "ece": 0.0109,
+        "flagged_share": 0.3111,
+        "tn": 5760,
+        "fp": 2120,
+        "fn": 597,
+        "tp": 751
+      },
+      "test": {
+        "threshold": 0.1774,
+        "accuracy": 0.7047,
+        "precision": 0.2769,
+        "recall": 0.5541,
+        "f1": 0.3693,
+        "roc_auc": 0.7028,
+        "pr_auc": 0.3065,
+        "ks": 0.2944,
+        "gini": 0.4057,
+        "brier": 0.122,
+        "ece": 0.0113,
+        "flagged_share": 0.3122,
+        "tn": 7724,
+        "fp": 2820,
+        "fn": 869,
+        "tp": 1080
+      }
+    }
+  },
+  "thresholds": {
+    "low_upper": 0.1506,
+    "high_lower": 0.2964
+  },
+  "economics": {
+    "avg_return_repaid": 0.1815,
+    "avg_loss_given_default": 0.4308,
+    "breakeven_pd": 0.2964
+  },
+  "risk_bands": {
+    "validation": [
+      {
+        "band": "Low Risk",
+        "loans": 5466,
+        "defaults": 461,
+        "observed_default_rate": 0.08433955360409806,
+        "mean_predicted_pd": 0.08504248926155028,
+        "share_of_loans": 0.5923276983094928,
+        "share_of_defaults": 0.34198813056379823
+      },
+      {
+        "band": "Medium Risk",
+        "loans": 3116,
+        "defaults": 661,
+        "observed_default_rate": 0.21213093709884467,
+        "mean_predicted_pd": 0.20814501439219715,
+        "share_of_loans": 0.3376679670567837,
+        "share_of_defaults": 0.4903560830860534
+      },
+      {
+        "band": "High Risk",
+        "loans": 646,
+        "defaults": 226,
+        "observed_default_rate": 0.3498452012383901,
+        "mean_predicted_pd": 0.3629767318605836,
+        "share_of_loans": 0.07000433463372345,
+        "share_of_defaults": 0.16765578635014836
+      }
+    ],
+    "test": [
+      {
+        "band": "Low Risk",
+        "loans": 7390,
+        "defaults": 673,
+        "observed_default_rate": 0.09106901217861976,
+        "mean_predicted_pd": 0.08718659097752558,
+        "share_of_loans": 0.5915312575042023,
+        "share_of_defaults": 0.3453052847614161
+      },
+      {
+        "band": "Medium Risk",
+        "loans": 4163,
+        "defaults": 916,
+        "observed_default_rate": 0.22003362959404277,
+        "mean_predicted_pd": 0.20776724646668585,
+        "share_of_loans": 0.33322660689986394,
+        "share_of_defaults": 0.46998460749102106
+      },
+      {
+        "band": "High Risk",
+        "loans": 940,
+        "defaults": 360,
+        "observed_default_rate": 0.3829787234042553,
+        "mean_predicted_pd": 0.3575474310537891,
+        "share_of_loans": 0.07524213559593372,
+        "share_of_defaults": 0.18471010774756286
+      }
+    ]
+  },
+  "champion_test_at_review_cutoff": {
+    "threshold": 0.1506,
+    "accuracy": 0.6398,
+    "precision": 0.25,
+    "recall": 0.6547,
+    "f1": 0.3619,
+    "roc_auc": 0.7028,
+    "pr_auc": 0.3065,
+    "ks": 0.2944,
+    "gini": 0.4057,
+    "brier": 0.122,
+    "ece": 0.0113,
+    "flagged_share": 0.4085,
+    "tn": 6717,
+    "fp": 3827,
+    "fn": 673,
+    "tp": 1276
+  },
+  "champion_test_at_high_cutoff": {
+    "threshold": 0.2964,
+    "accuracy": 0.8264,
+    "precision": 0.383,
+    "recall": 0.1847,
+    "f1": 0.2492,
+    "roc_auc": 0.7028,
+    "pr_auc": 0.3065,
+    "ks": 0.2944,
+    "gini": 0.4057,
+    "brier": 0.122,
+    "ece": 0.0113,
+    "flagged_share": 0.0752,
+    "tn": 9964,
+    "fp": 580,
+    "fn": 1589,
+    "tp": 360
+  },
+  "sensitivity_without_lc_pricing": {
+    "XGBoost without grade/sub_grade/int_rate": {
+      "test_roc_auc": 0.6954,
+      "test_pr_auc": 0.2909,
+      "test_ks": 0.2898
+    },
+    "Logistic Regression without grade/sub_grade/int_rate": {
+      "test_roc_auc": 0.6902
+    },
+    "Benchmark: sub_grade alone (rank of LC grade)": {
+      "test_roc_auc": 0.6723
+    },
+    "Benchmark: int_rate alone": {
+      "test_roc_auc": 0.673
+    }
+  },
+  "test_auc_bootstrap": {
+    "Logistic Regression": {
+      "auc_ci95": [
+        0.6890633014010922,
+        0.7148484483077735
+      ],
+      "diff_vs_Logistic Regression_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "Decision Tree": {
+      "auc_ci95": [
+        0.6641734825763737,
+        0.6895459087482761
+      ],
+      "diff_vs_Logistic Regression_ci95": [
+        -0.03073037344787702,
+        -0.01629369911315135
+      ]
+    },
+    "Random Forest": {
+      "auc_ci95": [
+        0.6876783336912526,
+        0.7136407338734235
+      ],
+      "diff_vs_Logistic Regression_ci95": [
+        -0.004804019816473376,
+        0.0034416857533764167
+      ]
+    },
+    "XGBoost": {
+      "auc_ci95": [
+        0.6900925379072487,
+        0.7167512539083833
+      ],
+      "diff_vs_Logistic Regression_ci95": [
+        -0.0014534787033902458,
+        0.006452534576851272
+      ]
+    }
+  },
+  "feature_importance_top15": {
+    "Interest rate": 0.3644,
+    "Credit inquiries (6 mths)": 0.176,
+    "Annual income": 0.1482,
+    "Loan term": 0.1368,
+    "Loan purpose": 0.1084,
+    "Revolving utilisation": 0.1083,
+    "LendingClub grade": 0.1039,
+    "Loan-to-income ratio": 0.0989,
+    "Revolving balance-to-income": 0.0672,
+    "Length of credit history": 0.0621,
+    "Share of credit lines open": 0.048,
+    "Loan amount": 0.048,
+    "Monthly installment": 0.0468,
+    "Employment length": 0.0464,
+    "Revolving balance": 0.0423
+  }
+}
