@@ -19,4 +19,4 @@
 | 15 | Tests | 16 pytest tests passing (data, leakage, split, preprocessing, training reproducibility, artefact load, prediction validity, SQL, dashboard). Fixed None-valued numeric inputs. |
 | 16 | Reproducibility | Two full `run_project.py` runs gave an identical `metrics.json`; added bootstrap AUC CIs. |
 | 17 | Documentation | README, methodology, model validation, business report, recommendations, resume text. |
-| 18 | Git | Local repository initialised and committed. **Not pushed**: awaiting permission. |
+| 18 | Git | Committed locally; pushed to github.com/samyakkasliwal123/credit-risk-analysis on 2026-12-07 with the owner's permission. |

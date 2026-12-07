@@ -1,7 +1,7 @@
 # TODO / remaining work
 
 ## Not done (needs a decision or a resource)
-- [ ] Publish to GitHub: waiting for the owner's explicit permission (repo name and visibility).
+- [x] Published to GitHub (2026-12-07).
 - [ ] Fairness / disparate-impact test: the dataset has no protected-group labels; it would need proxy methods (e.g. BISG) where legally allowed.
 - [ ] Add FICO/bureau data: removed from this public file version; would need a licensed source.
 
