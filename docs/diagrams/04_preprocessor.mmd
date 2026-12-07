@@ -1,0 +1,8 @@
+flowchart LR
+    IN["Applicant rows<br/>(numeric + categorical)"] --> CT{"ColumnTransformer"}
+    CT -- "25 numeric" --> N1["Median imputer"] --> N2["Winsorizer<br/>clip to train 0.5% / 99.5%"] --> N3["StandardScaler"]
+    CT -- "7 categorical" --> C1["Most-frequent imputer"] --> C2["One-hot encoder<br/>rare levels grouped,<br/>unknown ignored"]
+    N3 --> OUT["Model matrix<br/>98 columns"]
+    C2 --> OUT
+    OUT --> MOD["Classifier"]
+    NOTE["Everything is fitted on the<br/>2007-2010 training loans only"] -.-> CT

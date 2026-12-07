@@ -1,0 +1,12 @@
+flowchart TD
+    R["python run_project.py"] --> S1["1. Verify data<br/>(download if missing)"]
+    S1 --> S2["2-4. Train<br/>src.train.main()"]
+    S2 --> S3["5. EDA<br/>src.eda.run_eda()"]
+    S3 --> S4["6. Score applicants<br/>src.prediction"]
+    S4 --> S5["7. SQL<br/>src.sql_analysis"]
+    S5 --> DONE["streamlit run dashboard/app.py"]
+    subgraph TESTS["pytest: 16 tests"]
+        t1["test_data.py<br/>checksum, cleaning, features,<br/>leakage guard, time split"]
+        t2["test_model.py<br/>reproducibility, artefact load,<br/>valid PDs, SQL, dashboard"]
+    end
+    DONE -.-> TESTS

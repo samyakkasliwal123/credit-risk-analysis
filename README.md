@@ -70,6 +70,8 @@ The break-even PD comes from training-period cash flows: repaid loans returned 1
 * **Imbalance.** Class weights are tuned as a hyper-parameter. Models are judged on PR-AUC and KS, re-calibrated with Platt scaling, and use business thresholds instead of 0.5.
 * **Explainability.** SHAP TreeExplainer / LinearExplainer, aggregated back to business features, with the top risk-raising and risk-lowering factors given for each applicant.
 
+**How each component works, with diagrams:** [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
+
 Details: [`methodology.md`](reports/methodology.md) · [`model_validation.md`](reports/model_validation.md) · [`business_report.md`](reports/business_report.md) · [`sql_results.md`](reports/sql_results.md)
 
 ## Repository structure
@@ -94,6 +96,7 @@ credit-risk-analysis/
 ├── dashboard/app.py          # Streamlit dashboard (5 sections)
 ├── models/                   # credit_risk_model.joblib + per-model artefacts (generated)
 ├── reports/                  # reports, figures/, screenshots/, metrics, applicant assessments
+├── docs/                     # ARCHITECTURE.md + diagrams (Mermaid sources and PNGs)
 ├── tests/                    # pytest suite (16 tests)
 ├── run_project.py            # one-command pipeline
 ├── PROJECT_LOG.md · TODO.md · RESUME.md · INTERVIEW_PREP.md

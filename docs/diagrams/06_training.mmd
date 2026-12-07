@@ -1,0 +1,17 @@
+flowchart TD
+    T["Training loans 2007-2010"] --> G1 & G2 & G3 & G4
+    subgraph GRID["Hyper-parameter grid per model family"]
+        G1["Logistic Regression<br/>6 settings"]
+        G2["Decision Tree<br/>12 settings"]
+        G3["Random Forest<br/>8 settings"]
+        G4["XGBoost<br/>24 settings"]
+    end
+    G1 & G2 & G3 & G4 --> B["Keep each family's best<br/>by validation ROC-AUC"]
+    B --> C["Platt calibration on validation<br/>(turns scores into true probabilities)"]
+    C --> TH["F1-optimal threshold<br/>chosen on validation"]
+    TH --> TE["Score the test window once"]
+    TE --> SEL{"Champion rule:<br/>best validation AUC;<br/>simpler model wins<br/>if within 0.005"}
+    SEL --> CH["XGBoost champion<br/>test AUC 0.703"]
+    CH --> BANDS["Risk band thresholds"]
+    CH --> SHAP["SHAP explainer"]
+    CH --> SAVE[("credit_risk_model.joblib")]

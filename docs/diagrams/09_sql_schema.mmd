@@ -1,0 +1,23 @@
+erDiagram
+    LOANS ||--|| PREDICTIONS : "scored as"
+    LOANS {
+        TEXT loan_ref PK
+        TEXT issue_d
+        INTEGER default
+        REAL loan_amnt
+        INTEGER term
+        REAL int_rate
+        TEXT grade
+        REAL annual_inc
+        REAL dti
+        TEXT purpose
+        REAL revol_util
+        REAL inq_last_6mths
+        REAL loan_to_income
+    }
+    PREDICTIONS {
+        TEXT loan_ref PK
+        REAL probability_of_default
+        TEXT risk_category
+        TEXT split
+    }

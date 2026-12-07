@@ -1,0 +1,17 @@
+flowchart LR
+    subgraph DATA["Loaded once (cached)"]
+        d1[("loans_clean.parquet")]
+        d2[("scored_loans.parquet")]
+        d3["metrics.json<br/>model_comparison.csv<br/>feature_importance.csv"]
+        d4[("credit_risk_model.joblib")]
+    end
+    subgraph APP["dashboard/app.py"]
+        s1["1. Executive Overview<br/>KPIs, volume and default trend"]
+        s2["2. Borrower Risk Analysis<br/>band mix, default by income,<br/>employment, purpose, grade"]
+        s3["3. Model Performance<br/>comparison, ROC, PR, calibration,<br/>confusion matrices, SHAP"]
+        s4["4. Individual Assessment<br/>form, PD, band, factors"]
+        s5["5. Business Recommendations"]
+    end
+    d1 & d2 --> s1 & s2
+    d3 --> s3
+    d4 --> s4

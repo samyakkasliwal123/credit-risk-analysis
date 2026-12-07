@@ -1,0 +1,21 @@
+sequenceDiagram
+    actor U as Credit officer
+    participant D as Dashboard form
+    participant P as prediction.py
+    participant F as feature_engineering
+    participant M as Model pipeline
+    participant C as Platt calibrator
+    participant X as SHAP explainer
+    U->>D: Enter applicant details
+    D->>P: applicants_to_frame(record)
+    P->>F: add_features()
+    F-->>P: ratios, flags, bands
+    P->>M: predict_proba()
+    M-->>P: raw score
+    P->>C: transform(score)
+    C-->>P: probability of default
+    P->>P: assign Low / Medium / High
+    P->>X: shap_values()
+    X-->>P: contribution per feature
+    P-->>D: PD, band, top 3 risk and mitigating factors, explanation text
+    D-->>U: Decision support, officer decides

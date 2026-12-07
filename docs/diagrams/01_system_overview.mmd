@@ -1,0 +1,38 @@
+flowchart LR
+    subgraph SRC["Data source"]
+        A[("LendingClub<br/>LoanStats3a.csv<br/>42,542 rows x 145 cols")]
+        D[("LCDataDictionary.xlsx")]
+    end
+    subgraph PIPE["Python pipeline (src/)"]
+        L["data_loader.py<br/>download, checksum,<br/>schema check"]
+        P["preprocessing.py<br/>clean, target,<br/>leakage removal, split"]
+        F["feature_engineering.py<br/>13 derived features,<br/>sklearn preprocessor"]
+        E["eda.py<br/>12 charts +<br/>eda_summary.json"]
+        T["train.py<br/>tune 4 models,<br/>calibrate, select, bands"]
+        V["evaluate.py<br/>AUC, KS, PR-AUC,<br/>calibration, plots"]
+        X["explainability.py<br/>SHAP factors"]
+        R["prediction.py<br/>score applicants"]
+        S["sql_analysis.py<br/>build SQLite,<br/>run queries"]
+    end
+    subgraph OUT["Outputs"]
+        M[("models/<br/>credit_risk_model.joblib")]
+        DB[("credit_risk.db")]
+        REP["reports/<br/>metrics, figures,<br/>markdown reports"]
+        UI["dashboard/app.py<br/>Streamlit, 5 sections"]
+    end
+    A --> L
+    D --> L
+    L --> P --> F
+    F --> E --> REP
+    F --> T
+    T <--> V
+    T --> X
+    T --> M
+    M --> R
+    X --> R
+    R --> REP
+    R --> S --> DB
+    S --> REP
+    M --> UI
+    DB -.-> UI
+    REP --> UI

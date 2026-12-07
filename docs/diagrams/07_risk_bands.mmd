@@ -1,0 +1,7 @@
+flowchart TD
+    P["Calibrated probability of default (PD)"] --> Q1{"PD < 15.06%?<br/>(average training borrower)"}
+    Q1 -- yes --> LOW["LOW RISK<br/>59% of test loans<br/>9.1% defaulted<br/>Suggested: fast-track"]
+    Q1 -- no --> Q2{"PD >= 29.64%?<br/>(break-even PD)"}
+    Q2 -- no --> MED["MEDIUM RISK<br/>33% of test loans<br/>22.0% defaulted<br/>Suggested: full underwriting"]
+    Q2 -- yes --> HIGH["HIGH RISK<br/>7.5% of test loans<br/>38.3% defaulted<br/>Suggested: senior review,<br/>restructure before decline"]
+    BE["Break-even PD = gain / (gain + loss)<br/>= 18.15% / (18.15% + 43.08%) = 29.64%"] -.-> Q2

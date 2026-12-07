@@ -1,0 +1,32 @@
+flowchart LR
+    subgraph RAW["Raw borrower fields"]
+        a1[annual_inc]
+        a2[loan_amnt]
+        a3[installment]
+        a4[dti]
+        a5[revol_bal / revol_util]
+        a6[earliest_cr_line + issue_d]
+        a7[delinq / pub_rec / bankruptcies]
+        a8[emp_length]
+        a9[open_acc / total_acc]
+    end
+    subgraph ENG["Engineered features"]
+        f1["loan_to_income"]
+        f2["installment_to_income"]
+        f3["dti_incl_new_loan"]
+        f4["revol_bal_to_income"]
+        f5["utilization_band"]
+        f6["credit_history_years"]
+        f7["ever_delinquent<br/>recent_delinquency<br/>has_public_record"]
+        f8["emp_stability<br/>emp_length_missing"]
+        f9["open_to_total_acc"]
+    end
+    a1 --> f1 & f2 & f3 & f4
+    a2 --> f1
+    a3 --> f2 & f3
+    a4 --> f3
+    a5 --> f4 & f5
+    a6 --> f6
+    a7 --> f7
+    a8 --> f8
+    a9 --> f9

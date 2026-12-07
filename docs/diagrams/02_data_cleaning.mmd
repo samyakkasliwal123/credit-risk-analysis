@@ -1,0 +1,13 @@
+flowchart TD
+    A["Raw CSV<br/>42,542 rows"] --> B{"loan_status<br/>is a valid outcome?"}
+    B -- "no: 7 footer/summary rows" --> X1["dropped"]
+    B -- yes --> C["42,535 loans"]
+    C --> D["Target<br/>Charged Off = 1<br/>Fully Paid = 0"]
+    D --> E["Type fixes<br/>'13.5%' to 13.5<br/>'36 months' to 36<br/>'10+ years' to 10<br/>dates parsed"]
+    E --> F{"Column known<br/>at application time?"}
+    F -- "no: payments, recoveries,<br/>settlement, last_* fields" --> X2["removed<br/>(target leakage)"]
+    F -- yes --> G{"Fair and usable?"}
+    G -- "no: zip_code, addr_state,<br/>free text, constant columns" --> X3["excluded"]
+    G -- yes --> H["23 origination fields"]
+    H --> I["Duplicate check: 0 found"]
+    I --> J["loans_clean.parquet"]
